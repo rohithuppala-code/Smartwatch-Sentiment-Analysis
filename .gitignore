@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+venv/
+.env.local
+
+# ML / Model files
+*.pkl
+*.joblib
+*.pt
+*.pth
+models/
+checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# FastAPI
+static/
+uploads/
+
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.coverage
+pytest_cache/
